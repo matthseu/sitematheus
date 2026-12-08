@@ -1,0 +1,9 @@
+cd /d "C:\Users\matth\Desktop\site matheus"
+git config --global user.name "Matheus"
+git config --global user.email "contatocomath@gmail.com"
+git init
+git add .
+git commit -m "Primeiro envio do site Matheus"
+git branch -M main
+git remote add origin https://github.com/matthseu/sitematheus.git
+git push -u origin main
